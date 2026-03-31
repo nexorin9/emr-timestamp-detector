@@ -1,0 +1,16 @@
+.env
+venv/
+.venv/
+data/
+logs/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+score.json
+*.pyc
+*.log
+*.tmp
+dist/
+build/
+coverage/
